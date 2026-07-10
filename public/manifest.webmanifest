@@ -1,0 +1,18 @@
+{
+  "name": "Stargazer",
+  "short_name": "Stargazer",
+  "description": "Point your phone at the sky to reveal the constellations.",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#04060e",
+  "theme_color": "#04060e",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
